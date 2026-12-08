@@ -33,11 +33,11 @@ export default function Mission() {
               
               <p>As a father myself, these stories haunted me. What struck me most was that these were not always negligent parents — they were loving, caring individuals who simply had a momentary lapse in an otherwise normal day. A change in routine. A stressful morning. A sleeping child in the backseat.</p>
               
-              <p>I realized that we live in an age where our phones can detect our face, our cars can drive themselves, and we can video call someone on the other side of the world — yet we had no reliable system to prevent these preventable deaths.</p>
+              <p>I began exploring how connected devices might help caregivers in these situations, while recognizing that any safety claim would need careful testing.</p>
               
-              <p>That is when I assembled a team of engineers, child safety experts, and emergency response professionals to create NeverForgetBaby™. Our goal was simple: build a dependable system that alerts caregivers before tragedy strikes and escalates to additional help if they cannot respond.</p>
+              <p>NeverForgetBaby™ is being developed as a caregiver-alert concept. Prototype testing is in preparation; car-seat compatibility, alert timing, and performance have not been confirmed.</p>
               
-              <p>We have spent years developing and testing the technology, learning from emergency response workflows, and refining the product for real-world family use.</p>
+              <p>The project is preparing for prototype validation. No 911 integration or emergency-response partnership is being announced.</p>
               
               <p>NeverForgetBaby™ is more than a product — it is a mission to save lives.</p>
             </div>
@@ -52,25 +52,25 @@ export default function Mission() {
             <div className={styles.valueCard}>
               <Shield className={styles.valueIcon} size={32} />
               <h4 className={styles.valueTitle}>Safety First</h4>
-              <p className={styles.valueDesc}>Every decision we make is guided by one question: Will this save lives?</p>
+              <p className={styles.valueDesc}>We ask what evidence families need before relying on a safety product.</p>
             </div>
             
             <div className={styles.valueCard}>
               <Microscope className={styles.valueIcon} size={32} />
               <h4 className={styles.valueTitle}>Innovation</h4>
-              <p className={styles.valueDesc}>We leverage cutting-edge technology to solve age-old problems.</p>
+              <p className={styles.valueDesc}>We are exploring practical ways connected technology could support caregivers.</p>
             </div>
             
             <div className={styles.valueCard}>
               <Heart className={styles.valueIcon} size={32} />
               <h4 className={styles.valueTitle}>Compassion</h4>
-              <p className={styles.valueDesc}>These tragedies happen to loving parents — and we are here to help.</p>
+              <p className={styles.valueDesc}>Listening to caregivers is part of responsible product development.</p>
             </div>
             
             <div className={styles.valueCard}>
               <Handshake className={styles.valueIcon} size={32} />
               <h4 className={styles.valueTitle}>Partnership</h4>
-              <p className={styles.valueDesc}>We work closely with emergency services, legislators, and safety advocates.</p>
+              <p className={styles.valueDesc}>We are seeking planning conversations with caregivers and safety stakeholders.</p>
             </div>
             
             <div className={styles.valueCard}>
@@ -82,50 +82,17 @@ export default function Mission() {
             <div className={styles.valueCard}>
               <Scale className={styles.valueIcon} size={32} />
               <h4 className={styles.valueTitle}>Advocacy</h4>
-              <p className={styles.valueDesc}>We are committed to making this life-saving technology mandatory in all vehicles.</p>
+              <p className={styles.valueDesc}>We support careful, evidence-based discussion about vehicle safety.</p>
             </div>
           </div>
         </div>
 
         <div className={`${styles.journeyStrip} is-visible-target delay-300 ${isInView ? 'is-visible' : ''}`}>
-          <div className={styles.journeyScroll}>
-            <div className={styles.timelineNode}>
-              <div className={styles.year}>2020</div>
-              <div className={styles.arrow}>→</div>
-              <div className={styles.event}>Concept & Research</div>
-            </div>
-            
-            <div className={styles.timelineNode}>
-              <div className={styles.year}>2021</div>
-              <div className={styles.arrow}>→</div>
-              <div className={styles.event}>Development</div>
-            </div>
-            
-            <div className={styles.timelineNode}>
-              <div className={styles.year}>2022</div>
-              <div className={styles.arrow}>→</div>
-              <div className={styles.event}>Testing</div>
-            </div>
-            
-            <div className={styles.timelineNode}>
-              <div className={styles.year}>2023</div>
-              <div className={styles.arrow}>→</div>
-              <div className={styles.event}>Launch</div>
-            </div>
-            
-            <div className={styles.timelineNode}>
-              <div className={styles.year}>2024</div>
-              <div className={styles.arrow}>→</div>
-              <div className={styles.event}>Expansion (Pet Pad)</div>
-            </div>
-            
-            <div className={`${styles.timelineNode} ${styles.goalNode}`}>
-              <div className={styles.goalBadge}>GOAL</div>
-              <div className={styles.year}>2027</div>
-              <div className={styles.arrow}>→</div>
-              <div className={styles.event}>Mandatory in all new vehicles</div>
-            </div>
+          <div>
+            <div className={styles.statusLabel}>CURRENT DEVELOPMENT STAGE</div>
+            <p className={styles.event}>Prototype testing is in preparation. Performance validation is pending.</p>
           </div>
+          <p className={styles.event}>Car-seat compatibility and alert timing have not been confirmed.</p>
         </div>
       </div>
     </section>

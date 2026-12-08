@@ -24,13 +24,22 @@
   font-size: clamp(48px, 7vw, 88px);
   line-height: 0.9;
   color: var(--navy);
-  margin-bottom: 64px;
+  margin-bottom: 20px;
+}
+
+.intro {
+  max-width: 900px;
+  margin-bottom: 56px;
+  color: #444;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.7;
 }
 
 .stepsGrid {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
   margin-bottom: 80px;
 }
 
@@ -67,7 +76,7 @@
 
 .icon {
   color: var(--orange);
-  margin-bottom: 24px;
+  margin-bottom: 18px;
   position: relative;
   z-index: 1;
 }
@@ -91,7 +100,7 @@
 }
 
 .imageWrap {
-  margin-top: auto; /* keeps it at bottom */
+  margin: auto 0 0;
   padding-top: 24px;
   width: 100%;
 }
@@ -101,6 +110,15 @@
   height: auto;
   border-radius: 8px;
   border: 2px solid var(--navy);
+}
+
+.caption {
+  margin-top: 10px;
+  color: #555;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  text-align: left;
 }
 
 .arrow {
@@ -157,6 +175,12 @@
   font-family: var(--font-body);
   font-size: 0.85rem;
   color: #444;
+}
+
+@media (min-width: 1025px) {
+  .stepsGrid {
+    align-items: stretch;
+  }
 }
 
 @media (max-width: 1024px) {

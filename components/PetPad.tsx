@@ -27,8 +27,8 @@ export default function PetPad() {
               <div className={styles.featureItem}>
                 <Dog className={styles.featureIcon} size={28} />
                 <div className={styles.featureTextWrap}>
-                  <h4 className={styles.featureTitle}>Universal Pet Size</h4>
-                  <p className={styles.featureDesc}>Works with dogs and cats of all sizes, from small breeds to large</p>
+                  <h4 className={styles.featureTitle}>Pet-size evaluation</h4>
+                  <p className={styles.featureDesc}>Supported pet sizes and sensor placement are still being evaluated.</p>
                 </div>
               </div>
               
@@ -36,7 +36,7 @@ export default function PetPad() {
                 <Layers className={styles.featureIcon} size={28} />
                 <div className={styles.featureTextWrap}>
                   <h4 className={styles.featureTitle}>Anti-Slip Material</h4>
-                  <p className={styles.featureDesc}>Stays securely in place even with active pets moving around</p>
+                  <p className={styles.featureDesc}>Material choice and stability are pending prototype testing.</p>
                 </div>
               </div>
               
@@ -44,7 +44,7 @@ export default function PetPad() {
                 <Thermometer className={styles.featureIcon} size={28} />
                 <div className={styles.featureTextWrap}>
                   <h4 className={styles.featureTitle}>Temperature Monitoring</h4>
-                  <p className={styles.featureDesc}>Tracks vehicle temperature and alerts you before danger levels</p>
+                  <p className={styles.featureDesc}>Temperature monitoring and related alert behavior are under evaluation.</p>
                 </div>
               </div>
               
@@ -52,7 +52,7 @@ export default function PetPad() {
                 <Zap className={styles.featureIcon} size={28} />
                 <div className={styles.featureTextWrap}>
                   <h4 className={styles.featureTitle}>Easy Installation</h4>
-                  <p className={styles.featureDesc}>Place in back seat, cargo area, or crate — works anywhere</p>
+                  <p className={styles.featureDesc}>Supported placement options will be shared after testing.</p>
                 </div>
               </div>
               
@@ -60,15 +60,15 @@ export default function PetPad() {
                 <Battery className={styles.featureIcon} size={28} />
                 <div className={styles.featureTextWrap}>
                   <h4 className={styles.featureTitle}>Battery Powered</h4>
-                  <p className={styles.featureDesc}>Long-lasting battery with low-power alerts via the app</p>
+                  <p className={styles.featureDesc}>Battery design and low-power alert behavior are not yet confirmed.</p>
                 </div>
               </div>
               
               <div className={styles.featureItem}>
                 <Bell className={styles.featureIcon} size={28} />
                 <div className={styles.featureTextWrap}>
-                  <h4 className={styles.featureTitle}>Same Alert System</h4>
-                  <p className={styles.featureDesc}>Uses the same planned notification and emergency escalation workflow</p>
+                  <h4 className={styles.featureTitle}>Planned Caregiver Alerts</h4>
+                  <p className={styles.featureDesc}>Caregiver notifications are planned; emergency-response integrations are not confirmed.</p>
                 </div>
               </div>
             </div>
@@ -92,28 +92,28 @@ export default function PetPad() {
             <span className={styles.stepNum}>1</span>
             <div className={styles.stepWrap}>
               <h4 className={styles.stepTitle}>Place & Connect</h4>
-              <p className={styles.stepDesc}>Place the Pet Pad where your pet normally sits. Connect via Bluetooth to the NeverForgetBaby™ app.</p>
+              <p className={styles.stepDesc}>Setup and connectivity requirements are still in development.</p>
             </div>
           </div>
           <div className={styles.step}>
             <span className={styles.stepNum}>2</span>
             <div className={styles.stepWrap}>
               <h4 className={styles.stepTitle}>Automatic Detection</h4>
-              <p className={styles.stepDesc}>The pad detects when your pet is present and continuously monitors their safety status.</p>
+              <p className={styles.stepDesc}>Possible occupancy detection is a prototype design goal, pending validation.</p>
             </div>
           </div>
           <div className={styles.step}>
             <span className={styles.stepNum}>3</span>
             <div className={styles.stepWrap}>
-              <h4 className={styles.stepTitle}>Instant Alerts</h4>
-              <p className={styles.stepDesc}>Receive immediate alerts with the same escalating system as the baby version if you leave with your pet inside.</p>
+              <h4 className={styles.stepTitle}>Planned Alerts</h4>
+              <p className={styles.stepDesc}>Caregiver notifications are planned; delivery and timing will be shared after testing.</p>
             </div>
           </div>
           <div className={styles.step}>
             <span className={styles.stepNum}>4</span>
             <div className={styles.stepWrap}>
-              <h4 className={styles.stepTitle}>Emergency Response</h4>
-              <p className={styles.stepDesc}>If you do not respond, the system is designed to escalate according to your configured emergency settings.</p>
+              <h4 className={styles.stepTitle}>Caregiver & Designated Contacts</h4>
+              <p className={styles.stepDesc}>911 integration and emergency-response partnerships are not confirmed.</p>
             </div>
           </div>
         </div>

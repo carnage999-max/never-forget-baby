@@ -14,80 +14,80 @@ type FAQEntry = {
 const generalFaqs: FAQEntry[] = [
   {
     question: "How does NeverForgetBaby™ work?",
-    answer: "NeverForgetBaby™ is designed around a child device and mobile app that monitor whether a child may have been left in a vehicle. When the system detects a possible unsafe scenario, it sends escalating alerts to the connected caregiver device so the caregiver can respond quickly.",
+    answer: "The prototype is designed to detect possible seat occupancy and notify a caregiver when it detects separation. If the first alert is not acknowledged, the planned system can send additional caregiver alerts. We will share verified alert timing and escalation options after testing.",
   },
   {
-    question: "Is NeverForgetBaby™ compatible with all car seats?",
-    answer: "The child device is being designed for broad compatibility with common car seat styles. Final fit guidance, installation instructions, and any exceptions will be published before commercial release.",
+    question: "Which car seats will the prototype support?",
+    answer: "Car-seat compatibility is being evaluated. We will publish supported models and installation instructions before launch.",
   },
   {
     question: "Does it work with both Android and iPhone?",
-    answer: "Yes. NeverForgetBaby™ is being developed to support both Android and iOS devices.",
+    answer: "Support for Android and iOS is planned. Supported phone models and operating-system versions will be confirmed before launch.",
   },
   {
     question: "Do I need a smartphone to use NeverForgetBaby™?",
-    answer: "A smartphone is required to set up the system, manage authorized caregivers, receive app notifications, and review device status. Additional details about supported phones and operating system versions will be provided before launch.",
+    answer: "A smartphone app is part of the current design. Setup requirements and supported operating-system versions will be confirmed after testing.",
   },
 ];
 
 const caregiverFaqs: FAQEntry[] = [
   {
     question: "Can multiple caregivers be registered?",
-    answer: "Yes. The system is designed to support multiple authorized caregivers, allowing parents and other trusted family members or caregivers to use the same child device.",
+    answer: "Multi-caregiver use is being evaluated. Supported caregiver setups will be shared after testing.",
   },
   {
     question: "How does the system know which caregiver is responsible?",
-    answer: "The system is designed to identify the active caregiver based on the connected device or devices present with the child. The goal is to direct alerts to the appropriate caregiver while minimizing unnecessary notifications.",
+    answer: "Caregiver identification and alert routing are still in development. We will share verified behavior after testing.",
   },
   {
     question: "What happens if more than one caregiver is nearby?",
-    answer: "Multiple-caregiver scenarios are an important part of our testing. We are continuing to refine how the app handles shared drop-offs, handoffs, and family use so alerts remain clear in real-world situations.",
+    answer: "Shared drop-offs, handoffs, and multiple-caregiver scenarios are planned areas of evaluation. Supported behavior is not yet confirmed.",
   },
   {
     question: "Is there a limit to the number of smartphones?",
-    answer: "The system is intended to support multiple authorized devices for typical family use. Final supported limits may vary by software version and will be documented before launch.",
+    answer: "Supported devices and caregiver limits are still being evaluated. Details will be published before launch.",
   },
   {
     question: "What if I get a new phone?",
-    answer: "Replacing a phone is designed to be straightforward. After installing the app on the new device, you will be able to securely reconnect it to your NeverForgetBaby™ account without replacing the child device.",
+    answer: "Phone replacement and account setup flows are still in development. Instructions will be published when supported configurations are confirmed.",
   },
 ];
 
 const alertsFaqs: FAQEntry[] = [
   {
     question: "How do emergency response features work?",
-    answer: "Emergency response features are designed to escalate notifications if a child may have been unintentionally left in a vehicle. Depending on configuration and available services, this may include notifying designated emergency contacts and, where supported, initiating emergency response procedures.",
+    answer: "NeverForgetBaby is being developed to notify caregivers and designated contacts. 911 integration and emergency-response partnerships are not confirmed.",
   },
   {
     question: "Will it contact 911 automatically?",
-    answer: "Direct emergency dispatch capabilities may depend on supported services, location, user setup, and product version. We will publish clear details before launch so customers understand exactly what is included.",
+    answer: "No. 911 integration has not been confirmed. NeverForgetBaby is being developed to notify caregivers and designated contacts.",
   },
   {
     question: "Will it give false alerts?",
-    answer: "The system is being designed to reduce unnecessary alerts by evaluating child-device status and caregiver-device presence together. We are continuing to test and refine these scenarios before broad commercial deployment.",
+    answer: "False-alert behavior has not been validated. Occupancy detection and caregiver-device scenarios will need testing before performance claims can be made.",
   },
   {
     question: "What information is shared during an alert?",
-    answer: "Alert information may include device status, caregiver contact details, configured emergency contacts, and location data when enabled and supported. Exact sharing behavior will be controlled by product configuration and published privacy documentation.",
+    answer: "Information sharing is still being designed. The data used, recipients, and location behavior will be described in the product documentation before launch.",
   },
 ];
 
 const powerFaqs: FAQEntry[] = [
   {
     question: "How long does the battery last?",
-    answer: "The system is designed for extended battery life, with final battery specifications to be published before commercial release. Actual battery performance can vary based on settings, usage, temperature, and connectivity conditions.",
+    answer: "Battery-life targets and tested performance have not been confirmed. Final battery specifications will be published after prototype testing.",
   },
   {
     question: "Will I receive low-battery alerts?",
-    answer: "Yes. The system is designed to monitor battery status and send advance notifications through the mobile app when charging or replacement is needed.",
+    answer: "Low-battery notifications are being considered. Battery behavior and alert options will be confirmed after testing.",
   },
   {
     question: "Does this work without cellular service?",
-    answer: "Connectivity options and alert behavior may vary by product version, phone configuration, and coverage in a given area. We will make supported connectivity requirements clear before launch.",
+    answer: "Connectivity requirements and alert behavior are still under evaluation. Supported configurations will be published before launch.",
   },
   {
     question: "Is the child device waterproof?",
-    answer: "The device is being designed for everyday vehicle use, including common spills and normal wear. Final water-resistance guidance will be included in the product documentation.",
+    answer: "Water resistance has not been validated. Care and use guidance will be provided after testing.",
   },
 ];
 
@@ -149,7 +149,7 @@ export default function FAQ() {
           <div className={styles.label}>FREQUENTLY ASKED QUESTIONS</div>
           <h2 className={styles.title}>Everything You Need To Know</h2>
           <p className={styles.intro}>
-            NeverForgetBaby™ is still moving toward commercial launch. These answers reflect the product direction today, and final specifications, service availability, and policies will be published before release.
+            NeverForgetBaby™ is preparing for prototype testing. Alert timing, compatibility, emergency-response integrations, and final specifications have not been confirmed.
           </p>
         </div>
 

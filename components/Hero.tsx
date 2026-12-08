@@ -22,11 +22,11 @@ export default function Hero() {
           </h1>
           
           <p className={`${styles.subhead} ${styles.animateUp}`} style={{ transitionDelay: '300ms' }}>
-            A connected safety system designed to alert caregivers if a child may have been left behind in a vehicle.
+            A caregiver-alert concept in development. Prototype testing is being prepared; car-seat compatibility and alert timing are not confirmed.
           </p>
           
           <div className={`${styles.ctaRow} ${styles.animateUp}`} style={{ transitionDelay: '400ms' }}>
-            <Link href="#buy" className={`${styles.btnPrimary} btn`}>
+            <Link href="#contact" className={`${styles.btnPrimary} btn`}>
               JOIN LAUNCH LIST
             </Link>
             <Link href="#how-it-works" className={`${styles.btnSecondary} btn`}>
@@ -35,9 +35,9 @@ export default function Hero() {
           </div>
           
           <div className={`${styles.trustBar} ${styles.animateUp}`} style={{ transitionDelay: '500ms' }}>
-            <span className={styles.trustItem}><span className={styles.check}>✓</span> Emergency Escalation</span>
-            <span className={styles.trustItem}><span className={styles.check}>✓</span> Location-Aware Alerts</span>
-            <span className={styles.trustItem}><span className={styles.check}>✓</span> Works With Any Car Seat</span>
+            <span className={styles.trustItem}>Planned Caregiver Alerts</span>
+            <span className={styles.trustItem}>Location-Aware Alert Design</span>
+            <span className={styles.trustItem}>Prototype Testing in Preparation</span>
           </div>
         </div>
 

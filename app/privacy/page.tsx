@@ -206,7 +206,7 @@ export default function PrivacyPage() {
             <p>The Services may rely on third-party platforms or providers such as mobile operating systems, cloud providers, push notification providers, SMS providers, analytics tools, and authentication providers. Their privacy practices are governed by their own policies.</p>
 
             <h2>13. Do Not Rely on the Service as Emergency Dispatch</h2>
-            <p>Never Forget Baby is not a substitute for calling emergency services. Unless explicitly stated otherwise in a live, supported product feature, the Services do not guarantee direct contact with 911 or any emergency dispatcher.</p>
+            <p>NeverForgetBaby™ is being developed to notify caregivers and designated contacts. 911 integration and emergency-response partnerships are not confirmed. The service is not a substitute for calling emergency services.</p>
 
             <h2>14. Changes to This Privacy Policy</h2>
             <p>We may update this Privacy Policy from time to time. If we make material changes, we will update the effective date and may provide additional notice through the Services or by other appropriate means.</p>

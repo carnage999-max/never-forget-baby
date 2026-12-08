@@ -28,12 +28,12 @@ const spaceMono = Space_Mono({
 
 export const metadata: Metadata = {
   manifest: "/manifest.webmanifest",
-  title: 'NeverForgetBaby™ | Never Leave Your Child in a Hot Car',
-  description: 'NeverForgetBaby™ is a connected child and pet vehicle safety system designed to alert caregivers and escalate notifications when someone may have been left behind.',
+  title: 'NeverForgetBaby™ | Caregiver Alert Prototype',
+  description: 'NeverForgetBaby™ is preparing a caregiver-alert hardware prototype for testing. Car-seat compatibility, alert timing, and emergency-response integrations are not confirmed.',
   keywords: 'child car safety, hot car deaths, heatstroke prevention, baby car seat alarm, pet car safety',
   openGraph: {
-    title: 'NeverForgetBaby™ | Saving Lives Through Technology',
-    description: 'Connected vehicle safety alerts for families and caregivers.',
+    title: 'NeverForgetBaby™ | Caregiver Alert Prototype',
+    description: 'A caregiver-alert concept in development. Prototype testing is being prepared; compatibility and alert timing are not confirmed.',
     type: 'website',
   },
   icons: {

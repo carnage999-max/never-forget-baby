@@ -13,7 +13,7 @@ export default function Footer() {
               <Image src="/icon.png" alt="NeverForgetBaby™ Icon" width={64} height={64} className={styles.logoIcon} />
               <span className={styles.logoText}>NEVERFORGETBABY™</span>
             </div>
-            <p className={styles.tagline}>Saving Lives Through Technology</p>
+            <p className={styles.tagline}>Caregiver alert concept in development</p>
           </div>
 
           {/* Column 2 */}

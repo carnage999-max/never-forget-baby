@@ -50,7 +50,7 @@ export default function Contact() {
             <h2 className={styles.title}>We Are Here To Help.</h2>
             
             <p className={styles.body}>
-              Our customer support team is here to help. Reach out with any questions, bulk order inquiries, or press requests.
+              Have a question about the prototype or want launch updates? Choose “Launch List” in the inquiry type and send us a note.
             </p>
 
             <div className={styles.contactList}>
@@ -101,6 +101,7 @@ export default function Contact() {
                     <select id="inquiry" name="inquiry" required>
                       <option value="">Select an option...</option>
                       <option value="general">General Question</option>
+                      <option value="launch-list">Join the Launch List</option>
                       <option value="support">Order Support</option>
                       <option value="bulk">Bulk/Fleet Order</option>
                       <option value="press">Press Inquiry</option>

@@ -127,61 +127,31 @@
 }
 
 .journeyStrip {
-  overflow-x: auto;
-  padding-bottom: 20px;
-}
-
-.journeyScroll {
   display: flex;
-  min-width: max-content;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
+  gap: 20px 48px;
+  padding: 24px 32px;
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow-md);
 }
 
-.timelineNode {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-right: 32px;
-}
-
-.year {
-  font-family: var(--font-mono);
-  font-size: 1.2rem;
-  font-weight: bold;
-  color: var(--navy);
-}
-
-.arrow {
+.statusLabel {
+  margin-bottom: 8px;
   color: var(--orange);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
 }
 
 .event {
+  max-width: 480px;
+  margin: 0;
   font-family: var(--font-body);
   font-size: 0.95rem;
   color: #444;
-}
-
-.goalNode {
-  background: var(--orange);
-  color: var(--black);
-  padding: 12px 24px;
-  border: var(--border);
-  position: relative;
-}
-
-.goalNode .year, .goalNode .arrow, .goalNode .event {
-  color: var(--black);
-}
-
-.goalBadge {
-  position: absolute;
-  top: -12px;
-  left: 20px;
-  background: var(--navy);
-  color: var(--white);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  padding: 2px 8px;
 }
 
 @media (max-width: 1024px) {

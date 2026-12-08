@@ -1,6 +1,7 @@
 "use client";
 
 import { Armchair, Smartphone, MapPin, Siren } from 'lucide-react';
+import Link from 'next/link';
 import { useInView } from '../hooks/useInView';
 import styles from './Pricing.module.css';
 
@@ -30,7 +31,7 @@ export default function Pricing() {
               <li>✓ Warranty details before launch</li>
               <li>✓ Free shipping</li>
             </ul>
-            <button className={`${styles.btnBuy} btn`}>JOIN LAUNCH LIST</button>
+            <Link href="#contact" className={`${styles.btnBuy} btn`}>JOIN LAUNCH LIST</Link>
           </div>
 
           {/* Card 2 */}
@@ -49,7 +50,7 @@ export default function Pricing() {
               <li><span className={styles.checkPop}>✓</span> Warranty details before launch</li>
               <li><span className={styles.checkPop}>✓</span> Free shipping</li>
             </ul>
-            <button className={`${styles.btnBuy} btn`}>JOIN LAUNCH LIST</button>
+            <Link href="#contact" className={`${styles.btnBuy} btn`}>JOIN LAUNCH LIST</Link>
           </div>
 
           {/* Card 3 */}
@@ -67,7 +68,7 @@ export default function Pricing() {
               <li>✓ Warranty details before launch</li>
               <li>✓ Free shipping</li>
             </ul>
-            <button className={`${styles.btnBuy} btn`}>JOIN LAUNCH LIST</button>
+            <Link href="#contact" className={`${styles.btnBuy} btn`}>JOIN LAUNCH LIST</Link>
           </div>
         </div>
 

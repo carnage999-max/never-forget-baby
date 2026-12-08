@@ -51,7 +51,7 @@ export default function Navbar() {
           <Link href="/#mission" className={styles.link} onClick={() => setMobileMenuOpen(false)}>Our Mission</Link>
           <Link href="/#faq" className={styles.link} onClick={() => setMobileMenuOpen(false)}>FAQ</Link>
           <Link href="/#contact" className={styles.link} onClick={() => setMobileMenuOpen(false)}>Contact</Link>
-          <Link href="/#buy" className={`${styles.btnBuy} btn`} onClick={() => setMobileMenuOpen(false)}>
+          <Link href="/#contact" className={`${styles.btnBuy} btn`} onClick={() => setMobileMenuOpen(false)}>
             Join Launch List
           </Link>
         </div>
